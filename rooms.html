@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Suites - Vintage Resort</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo"><i class="fas fa-spa"></i><span>Vintage Resort</span></div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="rooms.html" class="nav-link active">Rooms</a></li>
+                <li><a href="amenities.html" class="nav-link">Amenities</a></li>
+                <li><a href="pools.html" class="nav-link">Pools</a></li>
+                <li><a href="golf.html" class="nav-link">Golf Pitch</a></li>
+                <li><a href="waterpark.html" class="nav-link">Water Park</a></li>
+                <li><a href="spa.html" class="nav-link">Spa & Wellness</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <section class="page-header" style="background-image: linear-gradient(rgba(26, 58, 46, 0.7), rgba(26, 58, 46, 0.7)), url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1920');">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content"><h1>Luxury Accommodations</h1><p>Your Home Away From Home</p></div>
+    </section>
+
+    <section class="rooms-page">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Accommodation</span>
+                <h2 class="section-title">Rooms & Suites</h2>
+                <p class="section-description">Choose from our selection of luxurious accommodations</p>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card fade-in">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600" alt="Standard Room">
+                        <div class="room-overlay">
+                            <button class="btn btn-primary book-room-btn" data-room="Standard Room">Book Room</button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Standard Room</h3>
+                        <p class="room-price">$150 <span>/ night</span></p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-check"></i> King-size bed</li>
+                            <li><i class="fas fa-check"></i> Mountain view</li>
+                            <li><i class="fas fa-check"></i> Free Wi-Fi</li>
+                            <li><i class="fas fa-check"></i> Mini bar</li>
+                            <li><i class="fas fa-check"></i> 35 sqm</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="room-card fade-in">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600" alt="Deluxe Suite">
+                        <div class="room-overlay">
+                            <button class="btn btn-primary book-room-btn" data-room="Deluxe Suite">Book Room</button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Deluxe Suite</h3>
+                        <p class="room-price">$250 <span>/ night</span></p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-check"></i> Separate living area</li>
+                            <li><i class="fas fa-check"></i> Balcony with view</li>
+                            <li><i class="fas fa-check"></i> Jacuzzi bathtub</li>
+                            <li><i class="fas fa-check"></i> Premium amenities</li>
+                            <li><i class="fas fa-check"></i> 60 sqm</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="room-card fade-in">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600" alt="Family Villa">
+                        <div class="room-overlay">
+                            <button class="btn btn-primary book-room-btn" data-room="Family Villa">Book Room</button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Family Villa</h3>
+                        <p class="room-price">$400 <span>/ night</span></p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-check"></i> 3 bedrooms</li>
+                            <li><i class="fas fa-check"></i> Private pool</li>
+                            <li><i class="fas fa-check"></i> Full kitchen</li>
+                            <li><i class="fas fa-check"></i> Garden access</li>
+                            <li><i class="fas fa-check"></i> 120 sqm</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="room-card fade-in">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600" alt="Honeymoon Suite">
+                        <div class="room-overlay">
+                            <button class="btn btn-primary book-room-btn" data-room="Honeymoon Suite">Book Room</button>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Honeymoon Suite</h3>
+                        <p class="room-price">$350 <span>/ night</span></p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-check"></i> Romantic décor</li>
+                            <li><i class="fas fa-check"></i> Private terrace</li>
+                            <li><i class="fas fa-check"></i> Champagne service</li>
+                            <li><i class="fas fa-check"></i> Spa access</li>
+                            <li><i class="fas fa-check"></i> 75 sqm</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="booking-modal-section">
+        <div class="modal" id="bookingModal">
+            <div class="modal-content">
+                <span class="modal-close" id="modalClose">&times;</span>
+                <h2>Book Your Stay</h2>
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-group"><label for="bookingName">Full Name</label><input type="text" id="bookingName" required></div>
+                    <div class="form-group"><label for="bookingEmail">Email</label><input type="email" id="bookingEmail" required></div>
+                    <div class="form-group"><label for="bookingPhone">Phone</label><input type="tel" id="bookingPhone" required></div>
+                    <div class="form-group"><label for="bookingRoom">Room Type</label>
+                        <select id="bookingRoom" required>
+                            <option value="">Select Room</option>
+                            <option value="Standard Room">Standard Room - $150/night</option>
+                            <option value="Deluxe Suite">Deluxe Suite - $250/night</option>
+                            <option value="Family Villa">Family Villa - $400/night</option>
+                            <option value="Honeymoon Suite">Honeymoon Suite - $350/night</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group"><label for="checkIn">Check-in</label><input type="date" id="checkIn" required></div>
+                        <div class="form-group"><label for="checkOut">Check-out</label><input type="date" id="checkOut" required></div>
+                    </div>
+                    <div class="form-group"><label for="guests">Number of Guests</label><input type="number" id="guests" min="1" max="10" value="2" required></div>
+                    <button type="submit" class="btn btn-primary btn-block">Confirm Booking</button>
+                    <div class="form-message" id="bookingMessage"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo"><i class="fas fa-spa"></i><span>Vintage Resort</span></div>
+                    <p>Experience luxury and nature at Ethiopia's premier resort destination.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="amenities.html">Amenities</a></li></ul></div>
+                <div class="footer-section"><h4>Facilities</h4><ul><li><a href="pools.html">Pools</a></li><li><a href="golf.html">Golf Pitch</a></li><li><a href="waterpark.html">Water Park</a></li><li><a href="spa.html">Spa & Wellness</a></li></ul></div>
+                <div class="footer-section"><h4>Contact Info</h4><ul><li><i class="fas fa-phone"></i> 0991053717</li><li><i class="fas fa-envelope"></i> azahelltradingplc@gmail.com</li><li><i class="fas fa-map-marker-alt"></i> Ethiopia</li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 Vintage Resort. All Rights Reserved.</p></div>
+        </div>
+    </footer>
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="script.js"></script>
+</body>
+</html>

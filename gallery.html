@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Vintage Resort</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo"><i class="fas fa-spa"></i><span>Vintage Resort</span></div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="rooms.html" class="nav-link">Rooms</a></li>
+                <li><a href="amenities.html" class="nav-link">Amenities</a></li>
+                <li><a href="pools.html" class="nav-link">Pools</a></li>
+                <li><a href="golf.html" class="nav-link">Golf Pitch</a></li>
+                <li><a href="waterpark.html" class="nav-link">Water Park</a></li>
+                <li><a href="spa.html" class="nav-link">Spa & Wellness</a></li>
+                <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content"><h1>Resort Gallery</h1><p>Discover Our Beauty</p></div>
+    </section>
+    <section class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Explore</span>
+                <h2 class="section-title">Resort Gallery</h2>
+                <p class="section-description">Discover the beauty of Vintage Resort through our stunning imagery</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in" data-image="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400" alt="Resort Exterior"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item fade-in" data-image="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?w=1200"><img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?w=400" alt="Swimming Pool"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item fade-in" data-image="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1200"><img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=400" alt="Spa Interior"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item fade-in" data-image="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1200"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=400" alt="Luxury Room"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item fade-in" data-image="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400" alt="Restaurant"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item fade-in" data-image="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=1200"><img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=400" alt="Garden View"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item fade-in" data-image="https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=1200"><img src="https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=400" alt="Golf Course"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item fade-in" data-image="https://images.unsplash.com/photo-1561459109-1f0f0c6b4b5e?w=1200"><img src="https://images.unsplash.com/photo-1561459109-1f0f0c6b4b5e?w=400" alt="Water Park"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item fade-in" data-image="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400" alt="Suite Interior"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+            </div>
+        </div>
+    </section>
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <img class="lightbox-image" id="lightboxImage" src="" alt="Gallery Image">
+    </div>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section"><div class="footer-logo"><i class="fas fa-spa"></i><span>Vintage Resort</span></div><p>Experience luxury and nature at Ethiopia's premier resort destination.</p><div class="social-links"><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div>
+                <div class="footer-section"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="amenities.html">Amenities</a></li></ul></div>
+                <div class="footer-section"><h4>Facilities</h4><ul><li><a href="pools.html">Pools</a></li><li><a href="golf.html">Golf Pitch</a></li><li><a href="waterpark.html">Water Park</a></li><li><a href="spa.html">Spa & Wellness</a></li></ul></div>
+                <div class="footer-section"><h4>Contact Info</h4><ul><li><i class="fas fa-phone"></i> 0991053717</li><li><i class="fas fa-envelope"></i> azahelltradingplc@gmail.com</li><li><i class="fas fa-map-marker-alt"></i> Ethiopia</li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 Vintage Resort. All Rights Reserved.</p></div>
+        </div>
+    </footer>
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="script.js"></script>
+</body>
+</html>
